@@ -1,0 +1,61 @@
+import java.util.Scanner;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);//if statements 
+
+        String name ;
+        int age;
+        boolean isStudent;
+
+        
+        System.out.print("Enter your name : ");
+        name = sc.nextLine();
+
+        System.out.print("Enter your Age : ");
+        age = sc.nextInt();
+
+        System.out.print("Are you a student (true / false ): ");
+        isStudent = sc.nextBoolean();
+
+        //group 1 
+
+        if (name.isEmpty()){
+            System.out.print("Enter your name  correctly!!: ");
+       
+        }
+        else{
+            System.out.println("Hello " + name);
+        }
+
+        //group 2 
+        if (age>= 65){
+            System.out.println("YOU ARE A SENIOR " +  "& you are"  + age + "years old");
+            
+        }
+        else if(age>=35){
+            System.out.println("You are an ADULT "  +  "& you are"  + age + "years old");
+            
+        }
+        else if(age>=18){
+            System.out.println("You are YOUNG "  +  "& you are "  +  age  + "years old");
+            
+        }
+        else{
+            System.out.println("you are a child " +  "& you are"  + age  +  "years old");
+        }
+
+        //group 3 
+        if(isStudent){
+            System.out.println("You are a STUDENT ");
+        }
+        else{
+           System.out.println("You are a NOT A  student  "); 
+            
+        }
+        
+
+        
+        sc.close();
+        
+    }
+}
