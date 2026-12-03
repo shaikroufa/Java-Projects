@@ -1,0 +1,25 @@
+import java.util.Scanner;
+class Main{
+    public static void main(String[]args){
+        Scanner sc = new Scanner(System.in);//login system
+        String correctUsername="Roufa";
+        String correctPassword ="1234rr";
+
+        System.out.print("Enter your user name : ");
+         String userName = sc.nextLine();
+
+         System.out.print("Enter your password: ");
+       String  password = sc.nextLine();
+
+        if(userName.equals(correctUsername) && password.equals(correctPassword)){
+         System.out.print("LOGIN SUCCESSFULL👍");  
+        }
+        else{
+            System.out.print("Enter correct details 👎");   
+        }
+
+        
+        sc.close();
+        
+    }
+}
