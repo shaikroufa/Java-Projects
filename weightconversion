@@ -1,0 +1,72 @@
+
+import java.util.Scanner;
+class Main{
+    public static void main(String[]args){
+        Scanner sc = new Scanner(System.in);
+        int choice;
+        double weight,result;
+        String unit=" ";
+        System.out.print("\n-----Weight Convertor-----\n");
+
+        while(true){ //dispalying  menu 
+           System.out.println("[1]Grams     -> Kilograms") ;
+           System.out.println("[2]KiloGrams -> grams") ;
+           System.out.println("[3]Pounds    -> Kilograms") ;
+           System.out.println("[4]Grams     -> Pounds") ;
+           System.out.println("[5]Pounds    -> Grams") ;
+           System.out.println("[6]Exit");
+
+            System.out.print("Enter your choice : ");
+            choice =sc.nextInt();
+
+            if (choice ==6 ){
+                System.out.print("thank you for using this code!!");
+                break;
+            }
+            if(choice <1 || choice >6){
+                System.out.print("Invalid choice ! Try again");
+                continue;
+            }
+            System.out.print("Enter weight : ");
+            weight =sc.nextDouble();
+
+            if(weight<0){
+                System.out.print("Weight cant be negitive ");
+                continue;
+            }
+            switch(choice){
+                case 1:
+                    result = weight/1000;
+                    unit="kgs";
+                    break;
+                case 2 :
+                    result =weight*1000;
+                    unit ="grams";
+                    break;
+                case 3:
+                    result= weight/2.20462;
+                    unit="kgs";
+                    break;
+                case 4:
+                    result =weight/453.592;
+                    unit ="pounds";
+                    break;
+                    
+                case 5:
+                    result = weight*453.592;
+                    unit ="grams";
+                    break;
+                default:
+                    result=0;
+                    unit="";
+                    
+                    }
+            System.out.print("\n------Result-------\n");
+            System.out.printf("Original Weight is : %.2f%s\n",weight);
+            System.out.printf("Converted Weight is :  %.2f %s\n",result,unit);
+            System.out.print("\n-------End ------\n");      
+            }
+           sc.close(); 
+        }
+    
+}
