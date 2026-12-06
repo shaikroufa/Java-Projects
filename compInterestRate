@@ -1,0 +1,30 @@
+import java.util.Scanner;
+class Main{
+    public static void main(String[]args){
+        Scanner sc = new Scanner(System.in);
+        double amount,principal,rate,time,Ci;
+        System.out.print("Enter the principal amount (Rs.): " );
+        principal =sc.nextDouble();
+
+          System.out.print("Enter annual interest rate (%): " );
+        rate =sc.nextDouble();
+
+          System.out.print("Enter the time period (Years) : " );
+        time =sc.nextDouble();
+
+          
+
+        amount = principal*Math.pow(1+rate/100,time);
+         Ci=amount - principal;
+        System.out.printf("\n-----------COMPOUND INTEREST DETAILS-----------\n");
+        System.out.printf("1.Principal Amount : %.2f/-\n", principal);
+        System.out.printf("2.Intreest Rate    : %.2f%%\n",rate);
+        System.out.printf("3.Time Perid       : %.2fYears \n",time);
+        System.out.printf("4.Compond Interest : %.2f/-\n",Ci);
+        System.out.printf("5.Final Amount     : %.2f/-\n",amount);
+
+         
+     sc.close();
+        
+    }
+}
